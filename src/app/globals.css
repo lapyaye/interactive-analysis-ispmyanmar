@@ -58,3 +58,19 @@ svg{
 .bar-container:hover .bar-cell:hover {
     opacity: 1;
 }
+
+
+/*Pie sector color on hover*/
+.recharts-pie-sector{
+    transition: all 0.2s ease-in-out;
+    transform-origin: center;
+}
+
+.recharts-layer:hover .recharts-pie-sector{
+    opacity: 0.7;
+}
+
+.recharts-layer:hover .recharts-pie-sector:hover{
+    opacity: 1;
+    transform: scale(1.01);
+}
