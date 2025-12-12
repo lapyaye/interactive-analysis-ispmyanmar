@@ -72,5 +72,4 @@ svg{
 
 .recharts-layer:hover .recharts-pie-sector:hover{
     opacity: 1;
-    transform: scale(1.01);
 }
