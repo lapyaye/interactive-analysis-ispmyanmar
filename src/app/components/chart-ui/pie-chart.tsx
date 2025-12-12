@@ -58,7 +58,7 @@ function PieChartApp({ props }: { props: SurveyData }) {
           className={'cursor-pointer'}
         >
           {payload?.map((entry, index) => (
-            <Cell key={`cell-${index}`} fill={entry.color} />
+            <Cell key={`cell-${index}`} fill={entry.color} className={'pie-slice'} />
           ))}
         </Pie>
       </PieChart>
